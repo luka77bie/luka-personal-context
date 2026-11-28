@@ -108,3 +108,24 @@ sources:
     kind: applicant_preferences
     locator: "2026-11-25 申请写作反馈以及 Cornell/UCL 复核。"
     scope: "本人确认保留思路、写实际行动和判断、避免套话式总结并使用英式拼写。"
+
+  - id: SRC-CHAT-COURSE-UPDATE
+    kind: applicant_chat_account
+    locator: "2026-11-27 大三课程复核与本人确认。"
+    scope: "本人当前选定课程及退选课程。正式证明以实时学生系统为准，注册变更后更新。"
+  - id: SRC-CHAT-PEER-DEBRIEF
+    kind: applicant_chat_account
+    locator: "2026-11-26 至 2026-11-27 Peer Mentoring debrief 准备讨论。"
+    scope: "确认幻灯片和 Speaker Notes 的准备，不证明会议已经完成或已有参与者反馈。"
+  - id: SRC-CHAT-STUDY-PREFERENCE
+    kind: applicant_preferences
+    locator: "2026-11-27 ECON32201 复习讨论。"
+    scope: "本人偏好中文解释、保留英文术语，并按理论、证据、批判和考试使用分层展开。"
+  - id: SRC-CHAT-CORNELL-FINAL
+    kind: applicant_chat_account
+    locator: "2026-11-28 Cornell PS 与 SOP 最终审查讨论。"
+    scope: "记录新版文件进入最终审查讨论，不代表已经定稿或提交。"
+  - id: SRC-CHAT-DEHGHANI
+    kind: applicant_chat_account
+    locator: "2026-11-28 Dr Dehghani 推荐信讨论。"
+    scope: "本人报告的决定与教授回复；提交状态和最终版本对具体项目的覆盖仍未确认。"

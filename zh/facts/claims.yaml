@@ -251,3 +251,43 @@ claims:
     owner_confirmation: confirmed_by_owner
     allowed_use: working_context
     restrictions: "Dragon Rise 不是已经确认的第六段。"
+
+  - id: EDU-004
+    statement: "本人于 2026-11-27 确认当前 120 学分大三计划为 ECON30451、ECON30001、ECON32201、BMAN30060、UCIL20122、UCIL24002 和 ECON32152，并确认退选 ECON30041、ECON30002 和 ECON35432。"
+    sources: [SRC-CHAT-COURSE-UPDATE]
+    source_type: applicant_account
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+    restrictions: "正式证明以实时学生系统为准，注册变更后更新。"
+  - id: PM-005
+    statement: "本人准备了 Peer Mentoring debrief 幻灯片，并要求在 Speaker Notes 中加入完整英文主持台词。"
+    sources: [SRC-CHAT-PEER-DEBRIEF]
+    source_type: applicant_account
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+    restrictions: "准备工作不证明会议已经完成，也不代表已有参与者反馈。"
+  - id: LRN-001
+    statement: "复习讲义时，本人偏好中文解释并保留英文术语，按理论、证据、批判性评价和考试使用方式组织。"
+    sources: [SRC-CHAT-STUDY-PREFERENCE]
+    source_type: applicant_preferences
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+  - id: APP-001
+    statement: "新版 Cornell PS 和 SOP 于 2026-11-28 进入提交前最终审查讨论。"
+    sources: [SRC-CHAT-CORNELL-FINAL]
+    source_type: applicant_account
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+    restrictions: "本人批准并有提交证据前，不标记为定稿或已提交。"
+  - id: REF-001
+    statement: "本人决定四个项目共用一封 Dr Dehghani 推荐信，已发送修改稿，并报告教授已修改并保存在电脑中。"
+    sources: [SRC-CHAT-DEHGHANI]
+    source_type: applicant_account
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+    restrictions: "以教授版本为准；尚未确认学校提交状态或最终版本对具体项目的覆盖。"

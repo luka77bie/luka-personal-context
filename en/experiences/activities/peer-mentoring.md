@@ -17,3 +17,8 @@ On 12 October, after a mentor withdrew, he notified six mentors that they would 
 **Individual contribution.** Shared coordination and follow-up with another coordinator and mentors. The teaching example needs firsthand confirmation.
 
 **Assistance and independent explanation.** Prior materials contain no disclosure. Identify the variables, assumptions and tests he can explain independently and preserve anonymity.
+
+
+## Debrief preparation · 26–27 November 2026
+
+As Student Coordinator, Jiacheng prepared a Peer Mentoring debrief deck and requested a complete English facilitation script in the Speaker Notes, including transitions, questions, responses to silence and handover language. This documents active preparation for running the session, not proof that the session was delivered or that participants responded in a particular way. PM-005.

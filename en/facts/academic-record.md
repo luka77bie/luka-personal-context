@@ -10,3 +10,8 @@
 | Final result | The degree is in progress | Use the final transcript or degree record |
 
 Record a GPA conversion and source only when the destination specifies a method. See the [Discrepancy log](conflicts.md) for housing marks and other details.
+
+
+## Confirmed Year 3 module set · 27 November 2026
+
+The current 120-credit plan is ECON30451, ECON30001 Advanced Microeconomics, ECON32201, BMAN30060, UCIL20122, UCIL24002 and ECON32152 Behavioural Economics. He confirmed dropping ECON30041, ECON30002 and ECON35432. Treat this as the applicant's current selection; use the live student record for formal proof and confirm any later timetable or registration change. EDU-004.

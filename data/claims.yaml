@@ -251,3 +251,43 @@ claims:
     owner_confirmation: confirmed_by_owner
     allowed_use: working_context
     restrictions: "Dragon Rise is not an approved sixth paragraph."
+
+  - id: EDU-004
+    statement: "On 27 November 2026, the applicant confirmed a current 120-credit Year 3 plan comprising ECON30451, ECON30001, ECON32201, BMAN30060, UCIL20122, UCIL24002 and ECON32152, and confirmed dropping ECON30041, ECON30002 and ECON35432."
+    sources: [SRC-CHAT-COURSE-UPDATE]
+    source_type: applicant_account
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+    restrictions: "Use the live student record for formal proof and update if registration changes."
+  - id: PM-005
+    statement: "The applicant prepared a Peer Mentoring debrief deck and requested a complete English facilitation script in the Speaker Notes."
+    sources: [SRC-CHAT-PEER-DEBRIEF]
+    source_type: applicant_account
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+    restrictions: "Preparation does not prove the session was delivered or establish participant feedback."
+  - id: LRN-001
+    statement: "For lecture revision, the applicant prefers Chinese explanation with English technical terms retained, organised from theory to evidence, critical evaluation and exam use."
+    sources: [SRC-CHAT-STUDY-PREFERENCE]
+    source_type: applicant_preferences
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+  - id: APP-001
+    statement: "Revised Cornell PS and SOP files entered final-review discussion on 28 November 2026."
+    sources: [SRC-CHAT-CORNELL-FINAL]
+    source_type: applicant_account
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+    restrictions: "Do not mark either file final or submitted without applicant approval and submission evidence."
+  - id: REF-001
+    statement: "The applicant chose one unified Dr Dehghani reference letter for four projects, had already sent the revised draft, and reported that the professor had revised and saved it on his computer."
+    sources: [SRC-CHAT-DEHGHANI]
+    source_type: applicant_account
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+    restrictions: "The professor's version is authoritative. No school submission or exact final programme coverage is confirmed."

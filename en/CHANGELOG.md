@@ -35,3 +35,7 @@ Both editions contain the full personal context, application methods, programme 
 ## 26 November 2026 · Latest application context sync
 
 Added the two-part graduate-study motivation, the confirmed Brazil collaboration episode, the five-part UCL MFin structure, writing constraints, WES calculator boundary, HKU draft-authorship boundary, Dragon Rise adoption constraint and Peer Mentoring coordination boundary. Added a task-specific context pack and mirrored all updates in Chinese.
+
+## 28 November 2026 · Two-day context review
+
+Added the confirmed Year 3 module set, Peer Mentoring debrief preparation, academic-revision preferences, Cornell final-review boundary and Dr Dehghani reference status. Added a bilingual recommendation-status page and corrected the application-index table layout.

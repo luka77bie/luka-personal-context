@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [简体中文](../../zh/context-packs/latest-application-context.md)
 
-Updated 26 November 2026 from the latest Cornell PS annotations, UCL discussion and application-review conversations.
+Updated 28 November 2026 from the latest Cornell PS annotations, UCL discussion and application-review conversations.
 
 ## Graduate-study motivation
 
@@ -30,3 +30,11 @@ Use five parts: simplified ICBC opening, Greater Boston housing project, Founder
 - Dragon Rise: NPV wording, a specific company example and any proposed solution require confirmation. The confirmed observation is that land scarcity and costly charging infrastructure can constrain electric-vehicle adoption in Hong Kong.
 - ETF: the out-of-sample result is documented, but an immediate psychological reaction is not.
 - Peer Mentoring: even reallocation with another coordinator and consultation about seeking another mentor are confirmed. Final recruitment is unresolved.
+
+
+## Updates from 27–28 November
+
+- **Academic record:** the applicant confirmed the current Year 3 module set and the replacement of Advanced Macroeconomics and the previously planned advanced-theory modules with Advanced Microeconomics and Behavioural Economics.
+- **Peer Mentoring:** preparation of the debrief deck and English Speaker Notes is documented. Delivery and participant response are not yet established.
+- **Cornell:** revised PS and SOP files entered final-review discussion on 28 November. They are not recorded as final or submitted. Length, factual attribution and the applicable AI-policy declaration remain final checks.
+- **Reference:** the applicant chose one unified Dr Dehghani letter for four projects and had already sent the revised draft. The professor reported that he had revised and saved it on his computer. No school submission is confirmed.

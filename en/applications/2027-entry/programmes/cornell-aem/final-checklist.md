@@ -22,3 +22,8 @@ Reviewed the two Cornell drafts dated 16 November (SRC-CORNELL-PS and SRC-CORNEL
 | AI policy | Official authorship and disclosure requirements were checked | The applicant controls structure and writing and completes any disclosure |
 
 [Academic SOP review](essays/academic-sop/review.md) · [PS review](essays/personal-statement/review.md)
+
+
+## Latest review boundary · 28 November 2026
+
+The applicant returned with revised PS and SOP files and asked whether they could be treated as final. Record this as a final-review stage only. Before changing the status to final or submitted, verify the current word counts in Word or the portal, preserve the separation between Founder Securities exploration and the later independent ETF extension, check every programme-specific claim, and complete any required AI-use declaration. Do not infer submission from the existence of a revised file.

@@ -108,3 +108,24 @@ sources:
     kind: applicant_preferences
     locator: "2026-11-25 application-writing feedback and Cornell/UCL review."
     scope: "Owner-confirmed preference to preserve reasoning, show concrete actions and judgements, avoid formulaic summaries and use British spelling."
+
+  - id: SRC-CHAT-COURSE-UPDATE
+    kind: applicant_chat_account
+    locator: "2026-11-27 Year 3 module review and applicant confirmation."
+    scope: "Current applicant-selected module set and dropped modules. Use the live student record for formal proof and update if registration changes."
+  - id: SRC-CHAT-PEER-DEBRIEF
+    kind: applicant_chat_account
+    locator: "2026-11-26 to 2026-11-27 Peer Mentoring debrief preparation discussion."
+    scope: "Confirms preparation of the deck and requested Speaker Notes. Does not establish delivery or participant feedback."
+  - id: SRC-CHAT-STUDY-PREFERENCE
+    kind: applicant_preferences
+    locator: "2026-11-27 ECON32201 revision discussion."
+    scope: "Owner-stated preference for Chinese explanation with English terminology, layered theory, evidence, critique and exam use."
+  - id: SRC-CHAT-CORNELL-FINAL
+    kind: applicant_chat_account
+    locator: "2026-11-28 Cornell PS and SOP final-review discussion."
+    scope: "Records that revised files entered final-review discussion. Does not establish a final or submitted version."
+  - id: SRC-CHAT-DEHGHANI
+    kind: applicant_chat_account
+    locator: "2026-11-28 Dr Dehghani reference-letter discussion."
+    scope: "Owner-reported decision and professor reply. Submission status and exact final programme coverage remain unconfirmed."

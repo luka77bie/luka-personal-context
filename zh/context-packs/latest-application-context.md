@@ -2,7 +2,7 @@
 
 [首页](../README.md) · [English](../../en/context-packs/latest-application-context.md)
 
-根据最新 Cornell PS 批注、UCL 讨论和申请修改聊天更新于 2026 年 11 月 26 日。
+根据最新 Cornell PS 批注、UCL 讨论和申请修改聊天更新于 2026 年 11 月 28 日。
 
 ## 读研动机
 
@@ -30,3 +30,11 @@
 - Dragon Rise：NPV 表述、具体企业案例和解决方案需核实。已确认观察是香港土地稀缺和充电成本较高可能约束电动车普及。
 - ETF：样本外结果有记录，但即时心理反应没有独立记录。
 - Peer Mentoring：与另一位协调员平均分配受影响学生，并商量是否寻找新导师已确认。最终招募结果未确认。
+
+
+## 11 月 27–28 日更新
+
+- **学术记录**：本人确认当前大三课程组合，并以 Advanced Microeconomics 和 Behavioural Economics 替换此前计划中的 Advanced Macroeconomics 及高级理论类课程。
+- **Peer Mentoring**：debrief 幻灯片和英文 Speaker Notes 的准备已有记录；会议是否已经完成以及参与者反馈尚未确认。
+- **Cornell**：11 月 28 日的新版 PS 与 SOP 已进入提交前最终审查讨论，但尚不标记为定稿或已提交。字数、事实归属和适用的 AI 政策声明仍需最后核对。
+- **推荐信**：本人决定四个项目共用一封 Dr Dehghani 推荐信，并已发送此前修改过的版本。教授表示已修改并保存在电脑中；尚未确认已向任何学校提交。
