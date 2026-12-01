@@ -20,3 +20,12 @@
 [基金轮动](../experiences/research/etf-rotation.md) · [篮球队长](../experiences/activities/basketball-captaincy.md) · [健身与马拉松](../experiences/activities/fitness-and-marathon.md) · [巴西汇率研究](../experiences/research/brazil-exchange-rate.md) · [朋辈辅导](../experiences/activities/peer-mentoring.md) · [住房研究](../experiences/research/boston-housing.md) · [工商银行](../experiences/internships/icbc.md) · [龙升](../experiences/internships/dragon-rise.md)
 
 这些特征是从行为归纳的观察，具体措辞待本人认可。[学习与工作方式](working-and-learning-style.md)
+
+
+## 最新确认的个人背景 · 2026-11-29
+
+- **英文名与团队观**：高中时因欣赏 Luka Dončić 而选择英文名 Luka，尤其认同他盘活团队体系的能力，而不只是个人高光。
+- **自主性**：本人认为健身和自主学习让自己变得更独立、自律，也重视 GPA 之外的学习。
+- **周围的人**：喜欢与自驱、有明确目标的人相处，并主动向他们学习。
+- **压力下的弱点**：事务集中时有时会急躁。在没有确认具体调整方法或改善场景前，只把它作为诚实的自我认知使用。
+- **实际表达关心**：把“花生烘焙坊”小程序作为生日礼物，体现他更倾向于做一件贴合对方、真正有用的事，而不是选择普通形式。

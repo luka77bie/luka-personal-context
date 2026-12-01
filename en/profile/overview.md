@@ -15,3 +15,8 @@ Campus and personal experience includes serving as Student Coordinator for BSc E
 For external use, check the [Claims register](../facts/claims.yaml) and [Discrepancies](../facts/conflicts.md) claim by claim.
 
 [Profile at a glance](../profile.md)
+
+
+Recent personal material adds the origin of the name Luka, his preference for self-driven peers, honest awareness that he can become impatient under a heavy task load, informal help for gym beginners, and the “花生烘焙坊” mini programme built as a personal gift. These are optional personality and interview materials, not replacements for academic evidence.
+
+[Peanut Bakery mini programme](../experiences/activities/peanut-bakery-mini-program.md)

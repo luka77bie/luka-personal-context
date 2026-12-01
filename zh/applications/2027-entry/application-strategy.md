@@ -2,7 +2,7 @@
 
 [首页](../../README.md) · [English](../../../en/applications/2027-entry/application-strategy.md)
 
-**周期**：2027 入学。**最近整理**：2026-11-28。
+**周期**：2027 入学。**最近整理**：2026-12-01。
 
 | 方向状态 | 目前的工作记录 |
 | --- | --- |
@@ -24,3 +24,12 @@
 ## 推荐信状态
 
 11 月 28 日，本人确认四个项目共用一封 Dr Dehghani 推荐信。他此前已经发送修改稿，教授表示已修改并保存在电脑中。最终内容以教授本人版本为准。目前尚未确认已向任何学校提交。见[推荐信状态](recommendation-status.md)。
+
+
+## 已确认的项目决定 · 11 月 29 日至 12 月 1 日
+
+- UCL MSc Finance 和 Cornell MPS AEM 已提交。Cornell video 环节待完成，计划 12 月 2 日提交。
+- UCL Private Equity with Digital Finance 是第二个 UCL 申请，目前仍在修改文书。
+- Duke MQM 选择 Finance 为首选 track、Strategy 为备选；行业选择 Financial Services，职能选择 Finance/Accounting。
+- LSE 顺序确认为 MISDI 第一、MSEA 第二；在核对正式项目名称和网申选择前保留缩写。
+- 本人表示 Finance 学习难度较高，对 Applied Economics 兴趣较低，同时更关注战略、管理和商业分析。将其视为当前项目偏好，不把它解释成放弃金融相关职业素材。

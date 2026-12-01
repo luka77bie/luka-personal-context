@@ -39,3 +39,7 @@
 ## 2026-11-28 · 两日聊天背景复核
 
 加入已确认的大三课程组合、Peer Mentoring debrief 准备、学术复习偏好、Cornell 最终审查边界和 Dr Dehghani 推荐信状态。新增中英文推荐信状态页，并修正申请目录表格排版。
+
+## 2026-12-01 · 提交、video 与个人背景更新
+
+记录 Cornell MPS AEM 和 UCL MSc Finance 已提交，加入 Cornell video 待办，更新 Duke 与 LSE 选择，新增 UCL PEDF 状态，确认 Peer Mentoring debrief 已实际主持，并加入 Luka 英文名、健身房社区行为和“花生烘焙坊”故事。全部内容均有中英文对应页面和明确证据边界。

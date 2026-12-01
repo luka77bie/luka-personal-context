@@ -19,6 +19,6 @@ On 12 October, after a mentor withdrew, he notified six mentors that they would 
 **Assistance and independent explanation.** Prior materials contain no disclosure. Identify the variables, assumptions and tests he can explain independently and preserve anonymity.
 
 
-## Debrief preparation · 26–27 November 2026
+## Debrief delivery and follow-up · 27–30 November 2026
 
-As Student Coordinator, Jiacheng prepared a Peer Mentoring debrief deck and requested a complete English facilitation script in the Speaker Notes, including transitions, questions, responses to silence and handover language. This documents active preparation for running the session, not proof that the session was delivered or that participants responded in a particular way. PM-005.
+As Student Coordinator, Jiacheng prepared and personally helped host the Peer Mentoring debrief on 27 November. He used a deck with English facilitation notes and shared responsibilities with the other coordinator. Formal follow-up thanked the coordinators for organising the session and required them to reconcile attendance before contacting absentees, continue staged follow-up with inactive mentors, and plan a further activity after 13:00 on 9 December. Names, addresses, attendance and individual response histories remain private. PM-005 and PM-006.

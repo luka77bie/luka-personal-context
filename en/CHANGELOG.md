@@ -39,3 +39,7 @@ Added the two-part graduate-study motivation, the confirmed Brazil collaboration
 ## 28 November 2026 · Two-day context review
 
 Added the confirmed Year 3 module set, Peer Mentoring debrief preparation, academic-revision preferences, Cornell final-review boundary and Dr Dehghani reference status. Added a bilingual recommendation-status page and corrected the application-index table layout.
+
+## 1 December 2026 · Submission, video and personal-context update
+
+Recorded Cornell MPS AEM and UCL MSc Finance as submitted, added the pending Cornell video plan, updated Duke and LSE choices, added UCL PEDF status, confirmed delivery of the Peer Mentoring debrief, and added the Luka-name, gym-community and “花生烘焙坊” stories. All additions have mirrored Chinese and English pages and explicit evidence boundaries.

@@ -291,3 +291,67 @@ claims:
     owner_confirmation: confirmed_by_owner
     allowed_use: working_context
     restrictions: "以教授版本为准；尚未确认学校提交状态或最终版本对具体项目的覆盖。"
+
+  - id: APP-002
+    statement: "本人确认已于 2026-11-29 提交 Cornell MPS AEM 申请，收到 video interview 环节，并计划于 12 月 2 日星期三提交视频。"
+    sources: [SRC-CHAT-SUBMISSION-DEC1, SRC-CHAT-CORNELL-VIDEO]
+    source_type: applicant_account
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+    restrictions: "具体 video 截止时间及时区以网申为准；实际提交后再更新状态。"
+  - id: APP-003
+    statement: "截至 2026-12-01，本人确认 UCL MSc Finance 申请已经提交。"
+    sources: [SRC-CHAT-SUBMISSION-DEC1]
+    source_type: applicant_account
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+    restrictions: "具体递交日期、回执和实际提交文件版本仍待登记。"
+  - id: APP-004
+    statement: "本人确认 Duke MQM 以 Finance 为首选 track、Strategy 为备选，LSE 以 MISDI 第一、MSEA 第二；UCL PEDF 仍在修改文书。"
+    sources: [SRC-CHAT-PROGRAMME-CHOICES]
+    source_type: applicant_account
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+    restrictions: "LSE 正式名称和网申选择核对前保留缩写；不得把 UCL PEDF 标记为已提交。"
+  - id: PM-006
+    statement: "本人准备并参与主持了 2026-11-27 的 BSc Economics Peer Mentoring debrief，随后协调匿名的出勤核对和分阶段跟进任务。"
+    sources: [SRC-CHAT-PEER-POSTDEBRIEF]
+    source_type: applicant_account
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+    restrictions: "不公开姓名、联系方式、出勤记录或个人回复历史。"
+  - id: PER-001
+    statement: "本人高中时因欣赏 Luka Dončić 而选择英文名 Luka，尤其认同其改善团队体系的能力。"
+    sources: [SRC-CHAT-DUKE-PERSONAL]
+    source_type: applicant_account
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+  - id: PER-002
+    statement: "本人重视独立、自主学习和有明确目标的同伴，并报告事务集中时有时会急躁。"
+    sources: [SRC-CHAT-DUKE-PERSONAL]
+    source_type: applicant_account
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+    restrictions: "没有具体应对或改善案例前，急躁只作为自我认知使用。"
+  - id: FIT-003
+    statement: "本人会非正式帮助健身房新手，并把它理解为传递自己曾经受益的经验。"
+    sources: [SRC-CHAT-DUKE-PERSONAL]
+    source_type: applicant_account
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+    restrictions: "不得写成正式教练工作。"
+  - id: PROJ-001
+    statement: "本人独立开发‘花生烘焙坊’微信小程序，作为送给喜欢烘焙的伴侣的生日礼物。"
+    sources: [SRC-CHAT-DUKE-PERSONAL]
+    source_type: applicant_account
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+    restrictions: "不宣称商业规模、收入、未经证实的用户量或私人关系细节。"

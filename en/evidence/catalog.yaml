@@ -129,3 +129,24 @@ sources:
     kind: applicant_chat_account
     locator: "2026-11-28 Dr Dehghani reference-letter discussion."
     scope: "Owner-reported decision and professor reply. Submission status and exact final programme coverage remain unconfirmed."
+
+  - id: SRC-CHAT-SUBMISSION-DEC1
+    kind: applicant_chat_account
+    locator: "2026-11-29 to 2026-12-01 applicant confirmations of Cornell MPS AEM and UCL MSc Finance submission."
+    scope: "Cornell submission date is owner-confirmed. UCL Finance is confirmed submitted, but the exact date and receipt remain open."
+  - id: SRC-CHAT-CORNELL-VIDEO
+    kind: applicant_chat_account
+    locator: "2026-11-29 to 2026-12-01 Cornell video-interview preparation."
+    scope: "Confirms receipt of the video stage and planned Wednesday submission. Practice templates are not official questions or approved scripts."
+  - id: SRC-CHAT-PROGRAMME-CHOICES
+    kind: applicant_chat_account
+    locator: "2026-11-29 to 2026-12-01 Duke, LSE and UCL PEDF application discussions."
+    scope: "Owner-confirmed programme ordering, tracks and current drafting status. Official titles and portal state require direct checks."
+  - id: SRC-CHAT-PEER-POSTDEBRIEF
+    kind: applicant_chat_account
+    locator: "2026-11-30 debrief follow-up discussion based on formal scheme feedback."
+    scope: "Confirms the 27 November session was organised and hosted and records anonymised follow-up duties. Personal attendance and contact details are excluded."
+  - id: SRC-CHAT-DUKE-PERSONAL
+    kind: applicant_chat_account
+    locator: "2026-11-29 Duke personal-material interview."
+    scope: "Owner-confirmed nickname origin, values, fitness community behaviour and mini-programme motivation. Assistant-created essay framing is not a fact."

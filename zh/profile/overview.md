@@ -15,3 +15,8 @@
 把这个概览当成导航。正式对外写作时，逐条查看 [事实](../facts/claims.yaml) 和 [冲突](../facts/conflicts.md)。
 
 [个人资料总览](../profile.md)
+
+
+最新个人素材补充了 Luka 英文名的来源、对自驱型同伴的偏好、事务集中时可能急躁的自我认知、在健身房帮助新手，以及作为个人礼物开发的“花生烘焙坊”小程序。这些适合补充 personality 和面试回答，不替代学术证据。
+
+[花生烘焙坊小程序](../experiences/activities/peanut-bakery-mini-program.md)

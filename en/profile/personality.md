@@ -20,3 +20,12 @@ Additional examples include aligning multiple sources in Brazil coursework, comp
 [ETF rotation](../experiences/research/etf-rotation.md) · [Basketball captaincy](../experiences/activities/basketball-captaincy.md) · [Fitness and marathon](../experiences/activities/fitness-and-marathon.md) · [Brazil exchange rates](../experiences/research/brazil-exchange-rate.md) · [Peer mentoring](../experiences/activities/peer-mentoring.md) · [Housing](../experiences/research/boston-housing.md) · [ICBC](../experiences/internships/icbc.md) · [Dragon Rise](../experiences/internships/dragon-rise.md)
 
 These descriptions are interpretations of observed behaviour. Confirm the wording with the applicant. [Working and learning style](working-and-learning-style.md)
+
+
+## Newly confirmed personal context · 29 November 2026
+
+- **Nickname and admired teamwork.** He chose the English name Luka in high school because he admired Luka Dončić, particularly his ability to make a team system work rather than only produce individual highlights.
+- **Self-direction.** He describes becoming more independent and disciplined through training and self-study, and says he values learning beyond GPA alone.
+- **People around him.** He prefers spending time with self-driven people who have clear goals and tries to learn from them.
+- **Pressure point.** He reports that he can become impatient when many tasks accumulate. Use this only as honest self-awareness unless a specific coping method or improvement example is confirmed.
+- **Practical care.** Building the “花生烘焙坊” mini programme as a birthday gift illustrates a preference for making something tailored and useful rather than choosing a generic gesture.

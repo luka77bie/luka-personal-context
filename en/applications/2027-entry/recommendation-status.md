@@ -2,7 +2,7 @@
 
 [Application index](index.md) · [简体中文](../../../zh/applications/2027-entry/recommendation-status.md)
 
-Updated 28 November 2026.
+Updated 1 December 2026.
 
 ## Dr Dehghani
 
@@ -13,3 +13,8 @@ Updated 28 November 2026.
 - Submission to any school, and the exact four-programme coverage in the final professor-controlled version, remain unconfirmed.
 
 Do not publish contact details, reproduce the letter, or claim that it has been submitted without portal or referee confirmation.
+
+
+## Tracking convention and follow-up
+
+In the applicant's tracker, green means submitted, yellow means invited but not yet submitted, and an unmarked entry means no invitation has been sent. On 1 December he planned to follow up on one pending academic reference and asked to review another referee's status. Treat the tracker and portal as authoritative; do not convert assistant counts into facts without checking the sheet.

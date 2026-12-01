@@ -2,4 +2,8 @@
 
 [Home](../../../../../README.md) · [Programme workspace](../status.md) · [简体中文](../../../../../../zh/applications/2027-entry/programmes/cornell-aem/submitted/README.md)
 
-Submission awaits applicant confirmation. Once confirmed, record the date, round, channel, approved version, disclosures and supporting evidence. Preserve the submitted version when making later corrections. Include an approved redacted copy or a reference to its location at the applicant’s request.
+The applicant confirmed submission of the Cornell MPS AEM application on 29 November 2026.
+
+Still to record: round, portal confirmation, exact submitted PS and SOP versions, declarations and supporting evidence. The video interview is a later stage and remains pending as of 1 December; planned completion is Wednesday, 2 December.
+
+Preserve the actual submitted versions if later drafts are edited.

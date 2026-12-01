@@ -38,3 +38,12 @@ Use five parts: simplified ICBC opening, Greater Boston housing project, Founder
 - **Peer Mentoring:** preparation of the debrief deck and English Speaker Notes is documented. Delivery and participant response are not yet established.
 - **Cornell:** revised PS and SOP files entered final-review discussion on 28 November. They are not recorded as final or submitted. Length, factual attribution and the applicable AI-policy declaration remain final checks.
 - **Reference:** the applicant chose one unified Dr Dehghani letter for four projects and had already sent the revised draft. The professor reported that he had revised and saved it on his computer. No school submission is confirmed.
+
+
+## Updates through 1 December 2026
+
+- **Submitted:** Cornell MPS AEM was submitted on 29 November. UCL MSc Finance is also confirmed submitted; its exact submission date and receipt remain to be recorded.
+- **Cornell video:** the video stage has been received. Jiacheng plans to submit it on Wednesday, 2 December, before the previously reported Thursday deadline. Practice templates are not official questions or scripts to read.
+- **Current applications:** UCL Private Equity with Digital Finance remains under applicant revision. Duke MQM uses Finance first and Strategy second. LSE order is MISDI first and MSEA second.
+- **Peer Mentoring:** the 27 November debrief was actually hosted, not merely prepared. Attendance reconciliation, staged mentor follow-up and a 9 December activity are follow-up tasks; individual records stay private.
+- **Personal interview material:** the name Luka comes from Luka Dončić; fitness is linked to independence, discipline and helping newcomers; “花生烘焙坊” is a personal product built as a tailored gift. These are optional stories, not substitutes for academic evidence.

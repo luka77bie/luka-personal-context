@@ -19,3 +19,8 @@ The strongest application use is the process: setting a demanding goal, maintain
 Claims FIT-001 and FIT-002. Source SRC-CHAT-FITNESS. The weight change, usual training frequency, half-marathon result and marathon registration are owner-reported. Confirm the official race result and event date if a formal application needs them. Do not add medical details, exact current body measurements or body-image claims without explicit approval.
 
 [Story ST-10](../../stories/story-bank.md)
+
+
+## Community behaviour in the gym
+
+He reports helping beginners in the gym and sees it as passing on experience that once helped him. Alongside his account of moving from low confidence to sustained training and achieving his first pull-up, this adds a contribution dimension to the discipline story. Keep the account proportionate and do not turn informal help into a formal coaching role. FIT-003.

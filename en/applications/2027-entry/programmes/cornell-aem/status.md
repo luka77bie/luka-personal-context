@@ -2,11 +2,11 @@
 
 [Home](../../../../README.md) · [简体中文](../../../../../zh/applications/2027-entry/programmes/cornell-aem/status.md)
 
-**Entry** 2027 · **Status** Final review in progress; not submitted · **Checked** 28 November 2026
+**Entry** 2027 · **Status** Application submitted; video interview pending · **Checked** 1 December 2026
 
-Revised PS and SOP files were brought back for a possible final decision on 28 November. This records the applicant's intention to lock the main line rather than repeatedly rebuild it; it does not establish a final or submitted version.
+The applicant confirmed that he submitted the Cornell MPS AEM application on 29 November 2026 and received the video-interview stage. He plans to submit the video on Wednesday, 2 December. An earlier account says it is due before Thursday; verify the exact portal deadline and time zone.
 
-**Next step.** Complete the final length, factual-attribution and AI-policy checks, then record the exact applicant-approved version and submission date. Round and concentration still require confirmation.
+**Next step.** Complete the video independently, using short natural answers and verified experiences. Record the completion time after submission.
 
 - [Requirements](requirements.md) · [Programme research](programme-research.md) · [Fit and skills gaps](fit-and-gaps.md)
 - [Evidence map](evidence-map.md) · [Essay allocation](essay-allocation.md) · [Essays](essays/README.md)

@@ -291,3 +291,67 @@ claims:
     owner_confirmation: confirmed_by_owner
     allowed_use: working_context
     restrictions: "The professor's version is authoritative. No school submission or exact final programme coverage is confirmed."
+
+  - id: APP-002
+    statement: "The applicant confirmed that he submitted the Cornell MPS AEM application on 29 November 2026, received the video-interview stage and planned to submit the video on Wednesday, 2 December."
+    sources: [SRC-CHAT-SUBMISSION-DEC1, SRC-CHAT-CORNELL-VIDEO]
+    source_type: applicant_account
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+    restrictions: "Verify the exact video deadline and time zone in the portal. Update only after the video is actually submitted."
+  - id: APP-003
+    statement: "The applicant confirmed by 1 December 2026 that his UCL MSc Finance application had been submitted."
+    sources: [SRC-CHAT-SUBMISSION-DEC1]
+    source_type: applicant_account
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+    restrictions: "The exact submission date, receipt and submitted file versions remain to be recorded."
+  - id: APP-004
+    statement: "The applicant confirmed Duke MQM Finance as first-choice track and Strategy as backup, LSE MISDI as first choice and MSEA as second choice, while UCL PEDF remained under statement revision."
+    sources: [SRC-CHAT-PROGRAMME-CHOICES]
+    source_type: applicant_account
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+    restrictions: "Keep LSE acronyms until official titles and portal choices are checked. Do not mark UCL PEDF submitted."
+  - id: PM-006
+    statement: "The applicant prepared and helped host the BSc Economics Peer Mentoring debrief on 27 November 2026 and then coordinated anonymised attendance reconciliation and staged follow-up tasks."
+    sources: [SRC-CHAT-PEER-POSTDEBRIEF]
+    source_type: applicant_account
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+    restrictions: "Do not publish names, contact details, attendance records or individual response histories."
+  - id: PER-001
+    statement: "The applicant chose the English name Luka in high school because he admired Luka Dončić, especially his ability to improve a team's system."
+    sources: [SRC-CHAT-DUKE-PERSONAL]
+    source_type: applicant_account
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+  - id: PER-002
+    statement: "The applicant values independence, self-directed learning and goal-driven peers, and reports that he can become impatient when many tasks accumulate."
+    sources: [SRC-CHAT-DUKE-PERSONAL]
+    source_type: applicant_account
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+    restrictions: "Use impatience only as self-awareness unless a concrete coping or improvement example is confirmed."
+  - id: FIT-003
+    statement: "The applicant reports informally helping gym beginners and sees this as passing on experience that previously helped him."
+    sources: [SRC-CHAT-DUKE-PERSONAL]
+    source_type: applicant_account
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+    restrictions: "Do not describe this as formal coaching."
+  - id: PROJ-001
+    statement: "The applicant independently developed the '花生烘焙坊' WeChat mini programme as a tailored birthday gift for a partner who enjoys baking."
+    sources: [SRC-CHAT-DUKE-PERSONAL]
+    source_type: applicant_account
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+    restrictions: "Do not claim commercial scale, revenue, unsupported user adoption or private relationship details."

@@ -6,11 +6,14 @@ Start with the [Application strategy](application-strategy.md) and [Programme tr
 
 | Programme | Progress | Records |
 | --- | --- | --- |
-| Cornell Dyson MPS AEM | One fact and requirements review of existing PS and SOP drafts | [Status](programmes/cornell-aem/status.md) · [Requirements](programmes/cornell-aem/requirements.md) · [Review](programmes/cornell-aem/final-checklist.md) |
+| Cornell Dyson MPS AEM | Application submitted 29 November; video pending, planned 2 December | [Status](programmes/cornell-aem/status.md) · [Interview](programmes/cornell-aem/interview-prep.md) · [Submission](programmes/cornell-aem/submitted/README.md) |
 | Johns Hopkins Carey MS Finance | Both required essays and the optional statement reviewed | [Status](programmes/jhu-carey-finance/status.md) · [Requirements](programmes/jhu-carey-finance/requirements.md) |
 | Columbia SPS MS ERM | Under consideration. Candidate evidence and risk topics identified | [Status](programmes/columbia-erm/status.md) · [Requirements](programmes/columbia-erm/requirements.md) |
-| Duke Fuqua MQM | Under consideration. Track and programme-specific goals pending | [Status](programmes/duke-mqm/status.md) · [Requirements](programmes/duke-mqm/requirements.md) |
-| UCL MSc Finance | Personal-statement structure confirmed; five-part outline recorded | [Application strategy](application-strategy.md) · [Structure notes](programmes/ucl-mfin/structure.md) |
+| Duke Fuqua MQM | Preparing application; Finance first-choice track, Strategy backup | [Status](programmes/duke-mqm/status.md) · [Requirements](programmes/duke-mqm/requirements.md) |
+| UCL MSc Finance | Application submitted; confirmation date recorded 1 December | [Status](programmes/ucl-mfin/status.md) · [Structure notes](programmes/ucl-mfin/structure.md) |
+| UCL Private Equity with Digital Finance | Statement under applicant revision; submission not confirmed | [Status](programmes/ucl-pedf/status.md) |
+| LSE MISDI | First-choice LSE programme; preparing application | [Status](programmes/lse-misdi/status.md) |
+| LSE MSEA | Second-choice LSE programme; preparing differentiated statement | [Status](programmes/lse-msea/status.md) |
 
 Use the same structure for new programmes. Under each essay, record the applicant’s outline, draft location, scope of review and final version as available. Compare public instructions with the live portal, and identify pending items.
 

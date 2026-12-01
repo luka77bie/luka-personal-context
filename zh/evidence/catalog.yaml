@@ -129,3 +129,24 @@ sources:
     kind: applicant_chat_account
     locator: "2026-11-28 Dr Dehghani 推荐信讨论。"
     scope: "本人报告的决定与教授回复；提交状态和最终版本对具体项目的覆盖仍未确认。"
+
+  - id: SRC-CHAT-SUBMISSION-DEC1
+    kind: applicant_chat_account
+    locator: "2026-11-29 至 2026-12-01 本人确认 Cornell MPS AEM 和 UCL MSc Finance 提交状态。"
+    scope: "Cornell 提交日期由本人确认；UCL Finance 已确认提交，但具体日期和回执待补。"
+  - id: SRC-CHAT-CORNELL-VIDEO
+    kind: applicant_chat_account
+    locator: "2026-11-29 至 2026-12-01 Cornell video interview 准备讨论。"
+    scope: "确认已收到视频环节并计划周三提交；练习模板不是官方题目或批准的照读稿。"
+  - id: SRC-CHAT-PROGRAMME-CHOICES
+    kind: applicant_chat_account
+    locator: "2026-11-29 至 2026-12-01 Duke、LSE 和 UCL PEDF 申请讨论。"
+    scope: "本人确认的项目顺序、track 和当前文书状态；正式名称与网申状态需直接核对。"
+  - id: SRC-CHAT-PEER-POSTDEBRIEF
+    kind: applicant_chat_account
+    locator: "2026-11-30 基于项目正式反馈的 debrief 后续讨论。"
+    scope: "确认 11 月 27 日会议已组织并主持，并记录匿名后续职责；不收录个人出勤和联系方式。"
+  - id: SRC-CHAT-DUKE-PERSONAL
+    kind: applicant_chat_account
+    locator: "2026-11-29 Duke 个人素材访谈。"
+    scope: "本人确认的英文名来源、价值观、健身房社区行为和小程序动机；助手生成的文书框架不是事实。"
