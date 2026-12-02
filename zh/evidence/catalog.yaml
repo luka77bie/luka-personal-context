@@ -150,3 +150,8 @@ sources:
     kind: applicant_chat_account
     locator: "2026-11-29 Duke 个人素材访谈。"
     scope: "本人确认的英文名来源、价值观、健身房社区行为和小程序动机；助手生成的文书框架不是事实。"
+
+  - id: SRC-CHAT-PROGRESS-DEC2
+    kind: applicant_chat_account
+    locator: "2026-12-02 本人申请进度汇报。"
+    scope: "本人确认 HKU Master of Finance、UCL MSc Finance 和 Cornell MPS AEM 已提交，Cornell video essay 也已完成。HKU 与 UCL 的具体递交日期仍待登记。"

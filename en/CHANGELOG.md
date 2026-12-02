@@ -43,3 +43,7 @@ Added the confirmed Year 3 module set, Peer Mentoring debrief preparation, acade
 ## 1 December 2026 · Submission, video and personal-context update
 
 Recorded Cornell MPS AEM and UCL MSc Finance as submitted, added the pending Cornell video plan, updated Duke and LSE choices, added UCL PEDF status, confirmed delivery of the Peer Mentoring debrief, and added the Luka-name, gym-community and “花生烘焙坊” stories. All additions have mirrored Chinese and English pages and explicit evidence boundaries.
+
+## 2 December 2026 · Submission progress
+
+Recorded HKU Master of Finance as submitted, reconfirmed UCL MSc Finance submission, and changed the Cornell video essay from planned to completed. Added an HKU status page and updated the bilingual application index, context pack, claims and evidence register.

@@ -42,8 +42,8 @@
 
 ## 更新至 2026 年 12 月 1 日
 
-- **已提交**：Cornell MPS AEM 于 11 月 29 日提交。UCL MSc Finance 也由本人确认已提交，具体递交日期和回执待登记。
-- **Cornell video**：已收到视频环节。Jiacheng 计划于 12 月 2 日星期三、此前所述周四截止前提交。练习模板不是官方题目，也不是面试时照读的稿件。
+- **已提交**：Cornell MPS AEM 于 11 月 29 日提交。UCL MSc Finance 和 HKU Master of Finance 也由本人确认已提交，具体递交日期和回执待登记。
+- **Cornell video**：video essay 已于 12 月 2 日提交。练习模板仍只是准备材料，不是官方题目，也不能替代实际提交的回答。
 - **当前申请**：UCL Private Equity with Digital Finance 仍由本人修改；Duke MQM 为 Finance 第一、Strategy 第二；LSE 顺序为 MISDI 第一、MSEA 第二。
 - **Peer Mentoring**：11 月 27 日 debrief 已实际主持，不再只是准备状态。核对出勤、分阶段跟进导师及筹备 12 月 9 日活动属于后续任务，个人记录保持私密。
 - **个人面试素材**：Luka 英文名来自 Luka Dončić；健身与独立、自律和帮助新手相连；“花生烘焙坊”是作为贴合对方兴趣的礼物开发的个人产品。这些是可选故事，不替代学术证据。

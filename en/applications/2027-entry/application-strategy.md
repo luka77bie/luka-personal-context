@@ -2,7 +2,7 @@
 
 [Home](../../README.md) · [简体中文](../../../zh/applications/2027-entry/application-strategy.md)
 
-**Entry year** 2027. Updated on 1 December 2026.
+**Entry year** 2027. Updated on 2 December 2026.
 
 | Priority | Current record |
 | --- | --- |
@@ -28,7 +28,7 @@ On 28 November, the applicant confirmed that one unified Dr Dehghani reference l
 
 ## Confirmed programme decisions · 29 November to 1 December
 
-- UCL MSc Finance and Cornell MPS AEM are submitted. Cornell's video stage is pending, with completion planned for 2 December.
+- UCL MSc Finance, HKU Master of Finance and Cornell MPS AEM are submitted. Cornell's video essay was also submitted on 2 December.
 - UCL Private Equity with Digital Finance is a second UCL application and remains under statement revision.
 - Duke MQM uses Finance as the first-choice track and Strategy as the backup; Financial Services and Finance/Accounting are the selected industry and function.
 - For LSE, the applicant confirmed MISDI first and MSEA second. Keep the acronyms until the official programme titles and portal choices are checked.

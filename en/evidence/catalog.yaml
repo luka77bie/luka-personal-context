@@ -150,3 +150,8 @@ sources:
     kind: applicant_chat_account
     locator: "2026-11-29 Duke personal-material interview."
     scope: "Owner-confirmed nickname origin, values, fitness community behaviour and mini-programme motivation. Assistant-created essay framing is not a fact."
+
+  - id: SRC-CHAT-PROGRESS-DEC2
+    kind: applicant_chat_account
+    locator: "2026-12-02 applicant progress report."
+    scope: "Owner confirms HKU Master of Finance, UCL MSc Finance and Cornell MPS AEM are submitted, including completion of the Cornell video essay. Exact HKU and UCL submission dates remain open."

@@ -4,6 +4,6 @@
 
 The applicant confirmed submission of the Cornell MPS AEM application on 29 November 2026.
 
-Still to record: round, portal confirmation, exact submitted PS and SOP versions, declarations and supporting evidence. The video interview is a later stage and remains pending as of 1 December; planned completion is Wednesday, 2 December.
+The applicant also confirmed completion of the video essay on 2 December 2026. Still to record: round, portal confirmations, exact submitted PS and SOP versions, declarations, supporting evidence and the exact video completion time.
 
 Preserve the actual submitted versions if later drafts are edited.

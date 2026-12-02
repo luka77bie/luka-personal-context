@@ -43,3 +43,7 @@
 ## 2026-12-01 · 提交、video 与个人背景更新
 
 记录 Cornell MPS AEM 和 UCL MSc Finance 已提交，加入 Cornell video 待办，更新 Duke 与 LSE 选择，新增 UCL PEDF 状态，确认 Peer Mentoring debrief 已实际主持，并加入 Luka 英文名、健身房社区行为和“花生烘焙坊”故事。全部内容均有中英文对应页面和明确证据边界。
+
+## 2026-12-02 · 申请提交进度
+
+记录 HKU Master of Finance 已提交，再次确认 UCL MSc Finance 已提交，并把 Cornell video essay 从计划状态改为已完成。新增 HKU 状态页，同步更新中英文申请目录、背景包、事实表和证据表。

@@ -9,6 +9,6 @@
 Use [Research interview summary](../../../../context-packs/research-and-technical-interview.md) to check methods, assumptions, ownership, results and limits. Practise independently before checking facts and follow-up questions. Follow the [Programme rules](requirements.md) in the actual interview.
 
 
-## Current video stage · 1 December 2026
+## Completed video stage · 2 December 2026
 
-The applicant has received the video interview and plans to submit it on Wednesday, 2 December, before the reported Thursday deadline. He prefers concise, natural English and short sentences that preserve his own experience and wording. The practice questions and answer templates created in chat are preparation aids, not verified official questions or scripts to read. Confirm the platform rules on AI and pre-written material, and answer independently.
+The applicant confirmed that the video essay has been submitted. His preparation preference was concise, natural English and short sentences that preserved his own experience and wording. The practice questions and answer templates remain preparation aids, not verified official questions or a substitute for the answers actually submitted.

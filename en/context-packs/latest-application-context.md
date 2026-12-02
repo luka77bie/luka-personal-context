@@ -42,8 +42,8 @@ Use five parts: simplified ICBC opening, Greater Boston housing project, Founder
 
 ## Updates through 1 December 2026
 
-- **Submitted:** Cornell MPS AEM was submitted on 29 November. UCL MSc Finance is also confirmed submitted; its exact submission date and receipt remain to be recorded.
-- **Cornell video:** the video stage has been received. Jiacheng plans to submit it on Wednesday, 2 December, before the previously reported Thursday deadline. Practice templates are not official questions or scripts to read.
+- **Submitted:** Cornell MPS AEM was submitted on 29 November. UCL MSc Finance and HKU Master of Finance are also confirmed submitted; their exact submission dates and receipts remain to be recorded.
+- **Cornell video:** the video essay was submitted on 2 December. Practice templates remain preparation material, not official questions or a replacement for the answers actually submitted.
 - **Current applications:** UCL Private Equity with Digital Finance remains under applicant revision. Duke MQM uses Finance first and Strategy second. LSE order is MISDI first and MSEA second.
 - **Peer Mentoring:** the 27 November debrief was actually hosted, not merely prepared. Attendance reconciliation, staged mentor follow-up and a 9 December activity are follow-up tasks; individual records stay private.
 - **Personal interview material:** the name Luka comes from Luka Dončić; fitness is linked to independence, discipline and helping newcomers; “花生烘焙坊” is a personal product built as a tailored gift. These are optional stories, not substitutes for academic evidence.

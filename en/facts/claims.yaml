@@ -293,13 +293,14 @@ claims:
     restrictions: "The professor's version is authoritative. No school submission or exact final programme coverage is confirmed."
 
   - id: APP-002
-    statement: "The applicant confirmed that he submitted the Cornell MPS AEM application on 29 November 2026, received the video-interview stage and planned to submit the video on Wednesday, 2 December."
-    sources: [SRC-CHAT-SUBMISSION-DEC1, SRC-CHAT-CORNELL-VIDEO]
+    statement: "The applicant confirmed that he submitted the Cornell MPS AEM application on 29 November 2026 and completed the video essay on 2 December 2026."
+    sources: [SRC-CHAT-SUBMISSION-DEC1, SRC-CHAT-CORNELL-VIDEO, SRC-CHAT-PROGRESS-DEC2]
     source_type: applicant_account
     verification_status: owner_reported
     owner_confirmation: confirmed_by_owner
     allowed_use: working_context
-    restrictions: "Verify the exact video deadline and time zone in the portal. Update only after the video is actually submitted."
+    restrictions: "Preserve the actual submitted versions and confirmations. Do not replace them with later practice answers."
+
   - id: APP-003
     statement: "The applicant confirmed by 1 December 2026 that his UCL MSc Finance application had been submitted."
     sources: [SRC-CHAT-SUBMISSION-DEC1]
@@ -355,3 +356,12 @@ claims:
     owner_confirmation: confirmed_by_owner
     allowed_use: working_context
     restrictions: "Do not claim commercial scale, revenue, unsupported user adoption or private relationship details."
+
+  - id: APP-005
+    statement: "By 2 December 2026, the applicant confirmed submission of the HKU Master of Finance application."
+    sources: [SRC-CHAT-PROGRESS-DEC2]
+    source_type: applicant_account
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+    restrictions: "The exact submission date, portal receipt, submitted file versions and subsequent interview or decision status remain open."

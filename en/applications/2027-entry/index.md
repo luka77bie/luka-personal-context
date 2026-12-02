@@ -6,11 +6,12 @@ Start with the [Application strategy](application-strategy.md) and [Programme tr
 
 | Programme | Progress | Records |
 | --- | --- | --- |
-| Cornell Dyson MPS AEM | Application submitted 29 November; video pending, planned 2 December | [Status](programmes/cornell-aem/status.md) · [Interview](programmes/cornell-aem/interview-prep.md) · [Submission](programmes/cornell-aem/submitted/README.md) |
+| Cornell Dyson MPS AEM | Application submitted 29 November; video essay submitted 2 December | [Status](programmes/cornell-aem/status.md) · [Video record](programmes/cornell-aem/interview-prep.md) · [Submission](programmes/cornell-aem/submitted/README.md) |
 | Johns Hopkins Carey MS Finance | Both required essays and the optional statement reviewed | [Status](programmes/jhu-carey-finance/status.md) · [Requirements](programmes/jhu-carey-finance/requirements.md) |
 | Columbia SPS MS ERM | Under consideration. Candidate evidence and risk topics identified | [Status](programmes/columbia-erm/status.md) · [Requirements](programmes/columbia-erm/requirements.md) |
 | Duke Fuqua MQM | Preparing application; Finance first-choice track, Strategy backup | [Status](programmes/duke-mqm/status.md) · [Requirements](programmes/duke-mqm/requirements.md) |
-| UCL MSc Finance | Application submitted; confirmation date recorded 1 December | [Status](programmes/ucl-mfin/status.md) · [Structure notes](programmes/ucl-mfin/structure.md) |
+| UCL MSc Finance | Application submitted; status reconfirmed 2 December | [Status](programmes/ucl-mfin/status.md) · [Structure notes](programmes/ucl-mfin/structure.md) |
+| HKU Master of Finance | Application submitted; status confirmed 2 December | [Status](programmes/hku-mfin/status.md) |
 | UCL Private Equity with Digital Finance | Statement under applicant revision; submission not confirmed | [Status](programmes/ucl-pedf/status.md) |
 | LSE MISDI | First-choice LSE programme; preparing application | [Status](programmes/lse-misdi/status.md) |
 | LSE MSEA | Second-choice LSE programme; preparing differentiated statement | [Status](programmes/lse-msea/status.md) |

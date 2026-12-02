@@ -293,13 +293,14 @@ claims:
     restrictions: "以教授版本为准；尚未确认学校提交状态或最终版本对具体项目的覆盖。"
 
   - id: APP-002
-    statement: "本人确认已于 2026-11-29 提交 Cornell MPS AEM 申请，收到 video interview 环节，并计划于 12 月 2 日星期三提交视频。"
-    sources: [SRC-CHAT-SUBMISSION-DEC1, SRC-CHAT-CORNELL-VIDEO]
+    statement: "本人确认已于 2026-11-29 提交 Cornell MPS AEM 申请，并于 2026-12-02 完成 video essay 提交。"
+    sources: [SRC-CHAT-SUBMISSION-DEC1, SRC-CHAT-CORNELL-VIDEO, SRC-CHAT-PROGRESS-DEC2]
     source_type: applicant_account
     verification_status: owner_reported
     owner_confirmation: confirmed_by_owner
     allowed_use: working_context
-    restrictions: "具体 video 截止时间及时区以网申为准；实际提交后再更新状态。"
+    restrictions: "保留实际提交版本和确认记录，不用后续练习答案替换。"
+
   - id: APP-003
     statement: "截至 2026-12-01，本人确认 UCL MSc Finance 申请已经提交。"
     sources: [SRC-CHAT-SUBMISSION-DEC1]
@@ -355,3 +356,12 @@ claims:
     owner_confirmation: confirmed_by_owner
     allowed_use: working_context
     restrictions: "不宣称商业规模、收入、未经证实的用户量或私人关系细节。"
+
+  - id: APP-005
+    statement: "截至 2026-12-02，本人确认 HKU Master of Finance 申请已经提交。"
+    sources: [SRC-CHAT-PROGRESS-DEC2]
+    source_type: applicant_account
+    verification_status: owner_reported
+    owner_confirmation: confirmed_by_owner
+    allowed_use: working_context
+    restrictions: "具体递交日期、网申回执、实际提交版本及后续面试或结果状态仍待登记。"
