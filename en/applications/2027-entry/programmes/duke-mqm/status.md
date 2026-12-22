@@ -1,6 +1,12 @@
-# Duke Fuqua · MQM: Business Analytics
+# Duke MQM
 
-[Home](../../../../README.md) · [简体中文](../../../../../zh/applications/2027-entry/programmes/duke-mqm/status.md)
+[Applications](../../index.md) · [中文](../../../../../zh/applications/2027-entry/programmes/duke-mqm/status.md)
+
+**Working drafts available, submission unconfirmed** · Updated 22 December 2026
+
+Finance first, Strategy second. Review both short answers, the 25 items and the community essay. Check the event discount before submitting or paying.
+
+## Earlier notes · current status appears above
 
 **Entry** 2027 · **Status** Application preparation · **Checked** 29 November 2026
 

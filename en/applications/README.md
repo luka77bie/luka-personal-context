@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [简体中文](../../zh/applications/README.md)
 
+As of 22 December 2026, Manchester Financial Economics has made a conditional offer. The recorded reply deadline is 15 January 2027. Acceptance and payment remain unconfirmed. LSE choices appear separately. Where no decision is listed, no further outcome has been verified.
+
+[Programme details](2027-entry/index.md)
+
+## Historical notes
+
 | Programme | Current record | Applicant decisions and checks |
 | --- | --- | --- |
 | [Cornell Applied Economics and Management](cornell-aem.md) | Two working drafts reviewed for length and evidence | Concentration, round, and final author-approved versions |

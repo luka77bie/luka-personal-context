@@ -1,6 +1,16 @@
-# 约翰斯·霍普金斯大学凯瑞商学院 · 全日制金融学理学硕士
+# JHU Carey Finance
 
-[首页](../../../../README.md) · [English](../../../../../en/applications/2027-entry/programmes/jhu-carey-finance/status.md)
+[申请目录](../../index.md) · [English](../../../../../en/applications/2027-entry/programmes/jhu-carey-finance/status.md)
+
+**申请和视频均已提交** · 2026 年 12 月 22 日更新
+
+跟踪学校通知与材料清单
+
+## 此前记录，仅供回顾。当前状态见页首
+
+**12 月 12 日复盘**　12 月 9 日三篇材料已接近定稿，现已开始面试练习。提交前还要核对校区、题目与格式。未确认提交或收到面试邀请。
+
+## 前期审阅记录
 
 **2027 年入学 · 已完成工作稿首轮审阅 · 2026 年 11 月 22 日**
 

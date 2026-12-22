@@ -2,6 +2,24 @@
 
 [Home](../README.md) · [简体中文](../../zh/context-packs/latest-application-context.md)
 
+## 22 December · Interview reflection and story selection
+
+As of 22 December 2026, Manchester Financial Economics has made a conditional offer. The recorded reply deadline is 15 January 2027. Acceptance and payment remain unconfirmed. LSE choices appear separately. Where no decision is listed, no further outcome has been verified.
+
+Read [current status](../CURRENT.md) first. Both JHU and Columbia videos are complete. Practise the same question again in short phrases, explaining the choice and leaving time to state the outcome.
+
+For Duke, Luka made a mildly spicy version of his hometown oil-splashed noodles for three international flatmates in first year. All three enjoyed it. The choice of spice level gives a concrete way to discuss getting to know people. For travel, select one specific interaction.
+
+## 12 December review · Two questions about the same research
+
+[Current applications](../CURRENT.md) · This week’s practice notes come first. The dated drafting notes below describe earlier decisions.
+
+**Finance.** Why keep the simpler model? Adding trading activity failed to deliver a sustained improvement out of sample, so Luka retained the 60-day momentum benchmark. A separate question remains open. Higher trading activity could reflect investor attention or changes in liquidity. What evidence would distinguish the two?
+
+**Enterprise risk.** When should a model inform a decision? Use the same result to discuss the evidence needed before adopting a signal and what deterioration would trigger a review. These are proposed checks. Luka has made no claim to have approved models for an institution.
+
+**Speaking practice.** Explain one decision in a minute, retell it from keywords and take an unexpected follow-up. For a separate 90-second exercise on AI investment and productivity, ask whether faster-growing firms were already more likely to invest. Discuss how to find comparable firms and account for differences across sectors. These timings are for practice.
+
 Updated 28 November 2026 from the latest Cornell PS annotations, UCL discussion and application-review conversations.
 
 ## Graduate-study motivation

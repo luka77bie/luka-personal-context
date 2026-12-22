@@ -2,12 +2,23 @@
 
 [首页](README.md) · [English](../en/CURRENT.md)
 
+截至 2026 年 12 月 22 日，曼大金融经济学已获有条件录取。按此前通知记录，需在 2027 年 1 月 15 日前回复，接受与缴费状态待确认。LSE 两个志愿分别展示。表中未列录取结果的项目仅表示目前没有核实到新决定。
+
+| 项目 | 当前进度 |
+|---|---|
+| [曼彻斯特大学金融经济学](applications/2027-entry/programmes/manchester-fe/status.md) | 已获有条件录取，未确认接受 |
+| [Cornell MPS AEM](applications/2027-entry/programmes/cornell-aem/status.md) | 申请和视频均已提交 |
+| [UCL MSc Finance](applications/2027-entry/programmes/ucl-mfin/status.md) | 申请和视频均已提交 |
+| [JHU Carey Finance](applications/2027-entry/programmes/jhu-carey-finance/status.md) | 申请和视频均已提交 |
+| [Columbia ERM](applications/2027-entry/programmes/columbia-erm/status.md) | 申请和视频均已提交 |
+| [HKU Finance](applications/2027-entry/programmes/hku-mfin/status.md) | 已提交 |
+| [HKU MGM](applications/2027-entry/programmes/hku-mgm/status.md) | 已提交 |
+| [UCL Private Equity with Digital Finance](applications/2027-entry/programmes/ucl-pedf/status.md) | 已提交 |
+| [Imperial College London](applications/2027-entry/programmes/imperial/status.md) | 已提交 |
+| [LSE MISDI](applications/2027-entry/programmes/lse-misdi/status.md) | 已提交 · 第一志愿 |
+| [LSE MSEA](applications/2027-entry/programmes/lse-msea/status.md) | 已提交 · 第二志愿 |
+| [Duke MQM](applications/2027-entry/programmes/duke-mqm/status.md) | 文书讨论稿已形成，未确认提交 |
+
+## 职业方向
+
 本人在 2026 年 11 月 19 日确认，毕业后首选股票研究与公司基本面分析，长期希望研究多资产配置。量化检验是他希望用于投资研究的方法。后来提到的私募股权暂列探索方向，未重新确认前不替代这一顺序。CAR-001、CAR-002。
-
-最近整理：2026-11-25。
-
-- 曼彻斯特大学经济学理学学士，本科最后一年，预计 2027 年完成学位。
-- 康奈尔应用经济与管理硕士和约翰斯·霍普金斯大学凯瑞商学院金融硕士已有文书工作素材。哥伦比亚大学企业风险管理硕士、杜克大学富卡商学院商业分析硕士在考虑中。最终名单、批次与提交状态见 [2027 工作区](applications/2027-entry/index.md) 并由本人确认。
-- 当前职业重点与探索方向见 [申请策略](applications/2027-entry/application-strategy.md)，长期目标和申请取舍保留本人确认。
-- 篮球队长与健身、马拉松准备已补入非学术素材，用于说明角色调整和长期自律。
-- 本轮优先核对正式成绩与预测口径、本人英文样本、康奈尔专业方向、职业顺序，以及实习和朋辈辅导的个人贡献边界。见 [冲突表](facts/conflicts.md)。

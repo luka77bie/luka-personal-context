@@ -1,6 +1,16 @@
-# Johns Hopkins Carey · Full-time MS in Finance
+# JHU Carey Finance
 
-[Home](../../../../README.md) · [简体中文](../../../../../zh/applications/2027-entry/programmes/jhu-carey-finance/status.md)
+[Applications](../../index.md) · [中文](../../../../../zh/applications/2027-entry/programmes/jhu-carey-finance/status.md)
+
+**Application and video submitted** · Updated 22 December 2026
+
+Monitor messages and the supporting document checklist
+
+## Earlier notes · current status appears above
+
+**12 December review** · All three pieces were close to final on 9 December. Interview practice has begun. Check campus, prompts and formatting before submission. Submission and an interview invitation remain unconfirmed.
+
+## Earlier review
 
 **2027 entry · Initial draft review completed · 22 November 2026**
 

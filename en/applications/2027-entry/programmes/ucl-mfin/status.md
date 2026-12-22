@@ -1,6 +1,12 @@
 # UCL MSc Finance
 
-[Application index](../../index.md) · [简体中文](../../../../../zh/applications/2027-entry/programmes/ucl-mfin/status.md)
+[Applications](../../index.md) · [中文](../../../../../zh/applications/2027-entry/programmes/ucl-mfin/status.md)
+
+**Application and video submitted** · Updated 22 December 2026
+
+Monitor messages and the supporting document checklist
+
+## Earlier notes · current status appears above
 
 **Entry** 2027 · **Status** Application submitted · **Reconfirmed** 2 December 2026
 

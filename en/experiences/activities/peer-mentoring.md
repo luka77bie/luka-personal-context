@@ -22,3 +22,9 @@ On 12 October, after a mentor withdrew, he notified six mentors that they would 
 ## Debrief delivery and follow-up · 27–30 November 2026
 
 As Student Coordinator, Jiacheng prepared and personally helped host the Peer Mentoring debrief on 27 November. He used a deck with English facilitation notes and shared responsibilities with the other coordinator. Formal follow-up thanked the coordinators for organising the session and required them to reconcile attendance before contacting absentees, continue staged follow-up with inactive mentors, and plan a further activity after 13:00 on 9 December. Names, addresses, attendance and individual response histories remain private. PM-005 and PM-006.
+
+## A quieter gathering than expected
+
+Luka recalls feeling awkward when few people turned up for an end-of-term event. He chatted with the mentors about their studies, then presented the slides he had prepared. He enjoyed the conversation despite the small turnout.
+
+Use this for a question about responding in the moment. Asking participants about topics in advance is one idea for next time. There is no evidence yet of a change in attendance.

@@ -1,6 +1,12 @@
-# 杜克大学富卡商学院 · 商业分析管理学硕士
+# Duke MQM
 
-[首页](../../../../README.md) · [English](../../../../../en/applications/2027-entry/programmes/duke-mqm/status.md)
+[申请目录](../../index.md) · [English](../../../../../en/applications/2027-entry/programmes/duke-mqm/status.md)
+
+**文书讨论稿已形成，未确认提交** · 2026 年 12 月 22 日更新
+
+金融首选，战略备选。复核两道短答、25 件小事和社区贡献文书。提交或付款前核对说明会优惠。
+
+## 此前记录，仅供回顾。当前状态见页首
 
 **周期**：2027。**状态**：网申准备中。**核对日期**：2026-11-29。
 

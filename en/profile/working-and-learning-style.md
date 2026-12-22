@@ -14,3 +14,11 @@
 | Independent and team work | ETF and CFA had different ownership arrangements. | Which task does he prefer to own and where does he prefer collaboration? |
 
 Use these observations for internal discussion until the applicant endorses the wording. See the [Story bank](../stories/story-bank.md) for specific events.
+
+## How Luka finds time to practise
+
+On 7 December Luka described relying on steady effort and wanting variety in his life. Running gives him a tangible sense of achievement. He follows current affairs, speaks up in class and deliberately uses English in conversations at the gym. The last two settings give him everyday opportunities to practise speaking.
+
+## Research habits and plans
+
+Luka uses checklists and advance reminders to reduce procrastination. For equity research he plans to frame his question and tentative view first, use AI to gather opposing evidence, check primary sources and record what would change his mind. This is a training plan with no measured outcome yet.
